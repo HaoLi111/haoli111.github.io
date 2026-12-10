@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 Hi, This is Hao 👋
 
-I work on explanable AI for biomedical sciences. **Why?  B/c it's cheap to generate, but expensive to verify, explain and control.** I believe causal ML, Physics ML and many dynamical system /information theory can help. One recent work is [SDE+Proximal causal adjustment "From Confounded Screens to Cell Dynamics: Causal Correction for Plate Effects Assisted Auditable Evaluation of Stochastic Drug-Response Predictors
+I work on explanable AI for biomedical sciences. **Why?  B/c it's cheap to generate a lot of contents , but expensive to verify, explain or control them.** I believe causal ML, Physics ML and many dynamical system /information theory can help. One recent work is [SDE+Proximal causal adjustment "From Confounded Screens to Cell Dynamics: Causal Correction for Plate Effects Assisted Auditable Evaluation of Stochastic Drug-Response Predictors
 "]() (collaboration with Weihang at WashU). **Also looking for future startup collaboration on physical AI.**
 
 I was a Founding Engineer (and the 1st CTO of) an EdTech AI startup in San Jose—[Paradigm.Study](https://www.paradigm.study/)—where we built scalable adaptive learning agents and knowledge-tracing systems to deliver personalized learning experiences.
