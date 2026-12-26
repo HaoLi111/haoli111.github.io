@@ -3,7 +3,7 @@
 
 
 I work on explanable AI for biomedical sciences. **Why?  Because nowadays it's easy to generate a lot of contents , but expensive to verify, explain or control them.** I believe **causal ML, Physics ML and many dynamical system /information theory** can help. One recent work is [SDE+Proximal causal adjustment "From Confounded Screens to Cell Dynamics: Causal Correction for Plate Effects Assisted Auditable Evaluation of Stochastic Drug-Response Predictors
-"](https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1) (collaboration with Weihang at WashU). **Also looking for intern position 2027 summer!**
+"](https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1) (collaboration with Weihang at WashU). **Also looking for intern position 2027 summer!** [LinkedIn](https://www.linkedin.com/in/hao-li-a95a71171/)
 
 I was a Founding Engineer (and the 1st CTO of) an EdTech AI startup in San Jose—[Paradigm.Study](https://www.paradigm.study/)—where we built scalable adaptive learning agents and knowledge-tracing systems to deliver personalized learning experiences.
 My research on the decomposition of LLM dynamics (starting from memorization and training dynamics [LLMs — a decomposition story](./blog/llm-dynamics-decomposition/)  has recently been applied to agent system testing, and some following-up works with my code, proofs, and PRs directly used by the official OpenClaw-ShellBench benchmark repo. Then we also found a severe problem of the well known OPSD method [Clipping_reverses_alignment](https://arxiv.org/html/2609.38995v1) (collaboration with Di from WashU) with a quick explanation [video](https://www.youtube.com/watch?v=-rqQo5GGkM0&list=LL&index=2).
