@@ -1,23 +1,6 @@
 ## Hi, This is Hao 👋
 
 
-<!--
-**HaoLi111/HaoLi111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-Hi, This is Hao 👋
 
 I work on explanable AI for biomedical sciences. **Why?  Because nowadays it's easy to generate a lot of contents , but expensive to verify, explain or control them.** I believe **causal ML, Physics ML and many dynamical system /information theory** can help. One recent work is [SDE+Proximal causal adjustment "From Confounded Screens to Cell Dynamics: Causal Correction for Plate Effects Assisted Auditable Evaluation of Stochastic Drug-Response Predictors
 "](https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1) (collaboration with Weihang at WashU). **Also looking for intern position 2027 summer!**
@@ -28,9 +11,9 @@ My research on the decomposition of LLM dynamics (starting from memorization and
 
 If you check out my [Google Scholar page](https://scholar.google.com/citations?user=tDsQ2agAAAAJ&hl=en), you'll see a focus on ML+Bio and the interpretation of large models. I like to throw information theory, stats, and applied math into the works (although I am not always lucky). Currently, I am an AI Research Analyst at WashU Medicine and an incoming WashU Computer Science & Engineering PhD student. Following the [FuhaiLiAILab](https://fuhailiailab.github.io/), I’ve been deeply exploring AI+Bio. One of our works is [OmniCellAgent](https://agent.omni-cells.com/), a multi-agent orchestration system that navigates single-cell omics and biomedical literature to help cure disease. But the field that interests me most is what comes next: building AIs that learn from the structures of science and inform new structures *for* science. I believe the biggest breakthroughs won't come from just scaling data, but from integrating causal and physics structures to create AI that natively understands the underlying rules of the physical and biological world. 
 
-My history? I took math as an undergrad at UC Irvine, wanted to build things so I did a few hackathons, and then went on to get my Master's in Statistics at Columbia University. But my fascination with chaos theory, fractals, and complex multi-body systems actually began with a very specific hobby: designing, building, and competing with ultra-lightweight F3P indoor precision aerobatic RC airplanes. Why did I choose to do research? I noticed there are fundamental gaps, oversights, and alternative theories that haven't been explored. Throughout my experiences, there are many surprises and beautiful findings yet to be looked at—especially from the problems jointly given to us by nature and logic.
+I took math as an undergrad at UC Irvine, wanted to build things so I did a few hackathons, and then went on to get my Master's in Statistics at Columbia University. But my fascination with chaos theory, fractals, and complex multi-body systems actually began with a very specific hobby: designing, building, and competing with ultra-lightweight F3P indoor precision aerobatic RC airplanes. Why did I choose to do research? I noticed there are fundamental gaps, oversights, and alternative theories that haven't been explored. Throughout my experiences, there are many surprises and beautiful findings yet to be looked at—especially from the problems jointly given to us by nature and logic.
 
-**On why explanability would become bottlenecks of RSI and Auto research ** As AI increasingly automates scientific discovery, mathematical reasoning, and model development, the central challenge may shift from generating solutions to verifying them. Large language models can assist with difficult mathematical proofs and novel algorithm designs, but the growing volume and complexity of generated results make it increasingly difficult to ensure their correctness. Formal theorem provers demonstrate how verification can become more systematic, while AI-generated algorithms that outperform human-designed alternatives may remain difficult to interpret. I believe this makes explainability essential not only for understanding model predictions or improving generalization, but also for establishing the trustworthiness of automated discovery.
+**On why explanability would become bottlenecks of RSI and Auto research** As AI increasingly automates scientific discovery, mathematical reasoning, and model development, the central challenge may shift from generating solutions to verifying them. Large language models can assist with difficult mathematical proofs and novel algorithm designs, but the growing volume and complexity of generated results make it increasingly difficult to ensure their correctness. Formal theorem provers demonstrate how verification can become more systematic, while AI-generated algorithms that outperform human-designed alternatives may remain difficult to interpret. I believe this makes explainability essential not only for understanding model predictions or improving generalization, but also for establishing the trustworthiness of automated discovery.
 
 Explainability provides a level of abstraction that allows us to reason about a system without understanding every detail of its implementation or testing every possible case. By identifying structural properties, mathematical constraints, and underlying mechanisms, we can predict the behavior of models and classes of algorithms before running them, compare their outputs against physical or biological knowledge, and verify their consistency with explicit assumptions. As AI systems become more capable of conducting research and improving their own methods, the volume of generated results will continue to grow, making such structural understanding increasingly important. My research interest is therefore to connect explainable AI with mathematical theory, causal reasoning, and verifications against structural assumptions, developing methods that help us understand not only what a system does, but also what we can reliably know about its behavior, why we know it, and under which assumptions that knowledge remains valid.
 
